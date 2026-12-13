@@ -1,0 +1,24 @@
+@import '@fontsource-variable/archivo/wdth.css';
+
+#boot {
+  position: fixed; inset: 0; z-index: 10000;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem;
+  background: #0B0B0C; color: #F2F2F3; font-family: 'Archivo Variable', system-ui, sans-serif;
+  -webkit-app-region: drag; user-select: none;
+  transition: opacity 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+#boot b { font-size: 3.5rem; line-height: 1.1; font-weight: 600; font-stretch: 122%; }
+#boot span { font-size: 1rem; color: #8E8E95; }
+.boot-setup { position: absolute; top: calc(50% + 4.5rem); display: flex; flex-direction: column; align-items: center; gap: 0.75rem; visibility: hidden; }
+.boot-setup.busy { visibility: visible; }
+.boot-setup p { margin: 0; font-size: 0.875rem; }
+.boot-setup i { display: block; width: 14rem; height: 2px; overflow: hidden; background: rgb(142 142 149 / 0.3); }
+.boot-setup i::after { content: ''; display: block; width: 35%; height: 100%; background: currentColor; animation: boot-run 1.3s ease-in-out infinite; }
+@keyframes boot-run { from { transform: translateX(-100%); } to { transform: translateX(290%); } }
+#boot.done { opacity: 0; pointer-events: none; -webkit-app-region: no-drag; }
+[data-theme='light'] #boot { background: #EDEDEE; color: #151517; }
+[data-theme='light'] #boot span { color: #636369; }
+@media (prefers-reduced-motion: reduce) {
+  #boot { transition: none; }
+  .boot-setup i::after { width: 100%; opacity: 0.5; animation: none; }
+}

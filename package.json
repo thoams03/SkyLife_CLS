@@ -1,0 +1,112 @@
+{
+  "name": "skylife",
+  "author": "thoams",
+  "version": "1.0.0",
+  "description": "SkyLife: Premier Corporate Aviation Career",
+  "main": "out/main/index.js",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "test": "node --no-warnings --test tests/core.test.mts",
+    "postinstall": "",
+    "pack": "npm run build && electron-builder --dir",
+    "dist": "npm run build && electron-builder",
+    "data:update-airports": "node scripts/update-ourairports.cjs",
+    "data:update-restricted": "node scripts/update-restricted-airports.cjs"
+  },
+  "dependencies": {
+    "@electron-toolkit/utils": "^3.0.0",
+    "axios": "^1.7.9",
+    "node-simconnect": "^4.2.0",
+    "papaparse": "^5.4.1",
+    "sql.js": "^1.12.0"
+  },
+  "devDependencies": {
+    "@electron-toolkit/tsconfig": "^1.0.1",
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@maplibre/maplibre-gl-leaflet": "^0.1.4",
+    "@types/leaflet": "^1.9.14",
+    "@types/node": "^22.0.0",
+    "@types/papaparse": "^5.3.14",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/sql.js": "^1.4.9",
+    "@vitejs/plugin-react": "^5.2.0",
+    "autoprefixer": "^10.4.20",
+    "date-fns": "^4.1.0",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^5.0.0",
+    "framer-motion": "^11.12.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "maplibre-gl": "^6.22.0",
+    "postcss": "^8.4.49",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1",
+    "react-router-dom": "^7.18.7",
+    "tailwindcss": "^3.4.16",
+    "typescript": "^5.7.2",
+    "vite": "^7.3.8",
+    "zustand": "^5.0.2"
+  },
+  "build": {
+    "appId": "com.skylife.premier",
+    "productName": "SkyLife",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "out/**/*",
+      "!node_modules/sql.js/dist/**",
+      "node_modules/sql.js/dist/sql-wasm.js"
+    ],
+    "extraResources": [
+      {
+        "from": "data",
+        "to": "data",
+        "filter": [
+          "**/*",
+          "!*.db",
+          "!companies/**",
+          "!*.bak",
+          "!reference/**",
+          "!fbos.user.json"
+        ]
+      },
+      {
+        "from": "companies",
+        "to": "companies"
+      },
+      {
+        "from": "node_modules/sql.js/dist/sql-wasm.wasm",
+        "to": "sql-wasm.wasm"
+      }
+    ],
+    "win": {
+      "target": "zip",
+      "icon": "build/icon.ico",
+      "artifactName": "SkyLife-v${version}.${ext}"
+    },
+    "extraFiles": [
+      {
+        "from": "LICENSE",
+        "to": "LICENSE.txt"
+      },
+      "README.md",
+      "THIRD-PARTY.md",
+      "THIRD-PARTY-LICENSES.txt"
+    ],
+    "asarUnpack": [
+      "node_modules/regedit/vbs/**"
+    ],
+    "electronLanguages": [
+      "en-US"
+    ]
+  },
+  "license": "GPL-3.0-only"
+}

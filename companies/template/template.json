@@ -1,0 +1,36 @@
+{
+  "id": "my_company",
+  "name": "My Charter Company",
+  "callsign": "MYJET",
+  "accentColor": "#3D9BFF",
+  "homeMarket": ["US"],
+  "clientTypes": ["charter_request", "jet_card", "vip_charter", "fractional_owner"],
+  "domiciles": [
+    "KTEB - Teterboro / New York, NY",
+    "KVNY - Los Angeles, CA"
+  ],
+  "hubs": { "KTEB": 0.3 },
+  "maintenanceBases": [
+    { "icao": "KTEB", "intervalHours": 400 }
+  ],
+  "ownedFbos": [
+    { "icao": "KTEB", "name": "My Company Hangar" }
+  ],
+  "preferredFbos": {
+    "KVNY": "Name of an FBO you added at KVNY"
+  },
+  "fleet": [
+    {
+      "type": "Citation CJ4",
+      "icao": "C25C",
+      "category": "light_jet",
+      "serviceArea": "regional",
+      "maxPax": 8,
+      "maxRangeNm": 2165,
+      "minRunwayFt": 3410,
+      "maxZFW_lbs": 12500,
+      "maxPayload_lbs": 2100,
+      "tails": ["N100MY", "N200MY"]
+    }
+  ]
+}

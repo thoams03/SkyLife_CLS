@@ -1,0 +1,62 @@
+{
+  "description": "Curated European & UK Airports of Entry (AOE) with Customs & Immigration clearance for Part 135 / Part 91k corporate aviation.",
+  "airports": [
+    { "icao": "EGKB", "name": "London Biggin Hill", "country": "GB", "city": "London" },
+    { "icao": "EGLC", "name": "London City Airport", "country": "GB", "city": "London" },
+    { "icao": "EGSS", "name": "London Stansted", "country": "GB", "city": "London" },
+    { "icao": "EGGW", "name": "London Luton", "country": "GB", "city": "London" },
+    { "icao": "EGXF", "name": "Farnborough Airport", "country": "GB", "city": "Farnborough" },
+    { "icao": "EGPH", "name": "Edinburgh Airport", "country": "GB", "city": "Edinburgh" },
+    { "icao": "EGPF", "name": "Glasgow Airport", "country": "GB", "city": "Glasgow" },
+    { "icao": "EGGD", "name": "Bristol Airport", "country": "GB", "city": "Bristol" },
+    { "icao": "EGBB", "name": "Birmingham Airport", "country": "GB", "city": "Birmingham" },
+    { "icao": "EGJJ", "name": "Jersey Airport", "country": "JE", "city": "Jersey" },
+    { "icao": "EGJB", "name": "Guernsey Airport", "country": "GG", "city": "Guernsey" },
+
+    { "icao": "LFPB", "name": "Paris Le Bourget", "country": "FR", "city": "Paris" },
+    { "icao": "LFPG", "name": "Paris Charles de Gaulle", "country": "FR", "city": "Paris" },
+    { "icao": "LFPO", "name": "Paris Orly", "country": "FR", "city": "Paris" },
+    { "icao": "LFMN", "name": "Nice Côte d'Azur", "country": "FR", "city": "Nice" },
+    { "icao": "LFTZ", "name": "La Môle - Saint-Tropez", "country": "FR", "city": "Saint-Tropez" },
+    { "icao": "LFMD", "name": "Cannes - Mandelieu", "country": "FR", "city": "Cannes" },
+    { "icao": "LFML", "name": "Marseille Provence", "country": "FR", "city": "Marseille" },
+    { "icao": "LFLL", "name": "Lyon-Saint Exupéry", "country": "FR", "city": "Lyon" },
+
+    { "icao": "EDDM", "name": "Munich Airport", "country": "DE", "city": "Munich" },
+    { "icao": "EDDF", "name": "Frankfurt Airport", "country": "DE", "city": "Frankfurt" },
+    { "icao": "EDDS", "name": "Stuttgart Airport", "country": "DE", "city": "Stuttgart" },
+    { "icao": "EDDH", "name": "Hamburg Airport", "country": "DE", "city": "Hamburg" },
+    { "icao": "EDDB", "name": "Berlin Brandenburg", "country": "DE", "city": "Berlin" },
+    { "icao": "EDDK", "name": "Cologne Bonn Airport", "country": "DE", "city": "Cologne" },
+    { "icao": "EDLN", "name": "Mönchengladbach Airport", "country": "DE", "city": "Düsseldorf" },
+
+    { "icao": "LSGG", "name": "Geneva Cointrin", "country": "CH", "city": "Geneva" },
+    { "icao": "LSZH", "name": "Zurich Airport", "country": "CH", "city": "Zurich" },
+    { "icao": "LSZA", "name": "Lugano Airport", "country": "CH", "city": "Lugano" },
+    { "icao": "LSGS", "name": "Sion Airport", "country": "CH", "city": "Sion" },
+    { "icao": "LSGK", "name": "Saanen / Gstaad", "country": "CH", "city": "Gstaad" },
+
+    { "icao": "LIML", "name": "Milan Linate", "country": "IT", "city": "Milan" },
+    { "icao": "LIMC", "name": "Milan Malpensa", "country": "IT", "city": "Milan" },
+    { "icao": "LIRA", "name": "Rome Ciampino", "country": "IT", "city": "Rome" },
+    { "icao": "LIPZ", "name": "Venice Marco Polo", "country": "IT", "city": "Venice" },
+    { "icao": "LIRN", "name": "Naples International", "country": "IT", "city": "Naples" },
+    { "icao": "LIEO", "name": "Olbia Costa Smeralda", "country": "IT", "city": "Sardinia" },
+
+    { "icao": "LEMD", "name": "Madrid-Barajas", "country": "ES", "city": "Madrid" },
+    { "icao": "LEBL", "name": "Barcelona-El Prat", "country": "ES", "city": "Barcelona" },
+    { "icao": "LEMG", "name": "Málaga-Costa del Sol", "country": "ES", "city": "Málaga" },
+    { "icao": "LEIB", "name": "Ibiza Airport", "country": "ES", "city": "Ibiza" },
+    { "icao": "LEPA", "name": "Palma de Mallorca", "country": "ES", "city": "Mallorca" },
+
+    { "icao": "EHAM", "name": "Amsterdam Schiphol", "country": "NL", "city": "Amsterdam" },
+    { "icao": "EHRD", "name": "Rotterdam The Hague", "country": "NL", "city": "Rotterdam" },
+    { "icao": "EBBR", "name": "Brussels Airport", "country": "BE", "city": "Brussels" },
+    { "icao": "EBLG", "name": "Liège Airport", "country": "BE", "city": "Liège" },
+    { "icao": "ELLX", "name": "Luxembourg Airport", "country": "LU", "city": "Luxembourg" },
+
+    { "icao": "LOWW", "name": "Vienna International", "country": "AT", "city": "Vienna" },
+    { "icao": "LOWI", "name": "Innsbruck Airport", "country": "AT", "city": "Innsbruck" },
+    { "icao": "LOWS", "name": "Salzburg Airport", "country": "AT", "city": "Salzburg" }
+  ]
+}

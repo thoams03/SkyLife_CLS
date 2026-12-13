@@ -1,0 +1,65 @@
+{
+  "id": "magenta_line",
+  "name": "Magenta Line Jets",
+  "callsign": "MAGENTA",
+  "accentColor": "#E052C8",
+  "homeMarket": ["US"],
+  "clientTypes": ["charter_request", "jet_card", "vip_charter", "fractional_owner"],
+  "domiciles": [
+    "KAPA - Denver, CO",
+    "KTEB - Teterboro / New York, NY",
+    "KVNY - Los Angeles, CA",
+    "KPDK - Atlanta, GA",
+    "KBED - Boston, MA",
+    "KOPF - Miami, FL",
+    "KPWK - Chicago, IL",
+    "KDAL - Dallas, TX",
+    "KSDL - Scottsdale, AZ",
+    "KBFI - Seattle, WA"
+  ],
+  "hubs": { "KAPA": 0.2, "KTEB": 0.2, "KVNY": 0.15 },
+  "maintenanceBases": [
+    { "icao": "KAPA", "intervalHours": 400 },
+    { "icao": "KTEB", "intervalHours": 400 },
+    { "icao": "KVNY", "intervalHours": 400 },
+    { "icao": "KPDK", "intervalHours": 400 }
+  ],
+  "fleet": [
+    {
+      "type": "Pilatus PC-12",
+      "icao": "PC12",
+      "category": "turboprop",
+      "serviceArea": "regional",
+      "maxPax": 8,
+      "maxRangeNm": 1800,
+      "minRunwayFt": 2600,
+      "maxZFW_lbs": 9039,
+      "maxPayload_lbs": 2236,
+      "tails": ["N12ML", "N47ML"]
+    },
+    {
+      "type": "Citation CJ4",
+      "icao": "C25C",
+      "category": "light_jet",
+      "serviceArea": "regional",
+      "maxPax": 8,
+      "maxRangeNm": 2165,
+      "minRunwayFt": 3410,
+      "maxZFW_lbs": 12500,
+      "maxPayload_lbs": 2100,
+      "tails": ["N25ML", "N52ML", "N88ML"]
+    },
+    {
+      "type": "Citation Longitude",
+      "icao": "C700",
+      "category": "super_midsize",
+      "serviceArea": "global",
+      "maxPax": 8,
+      "maxRangeNm": 3500,
+      "minRunwayFt": 4900,
+      "maxZFW_lbs": 26000,
+      "maxPayload_lbs": 2700,
+      "tails": ["N70ML", "N77ML"]
+    }
+  ]
+}

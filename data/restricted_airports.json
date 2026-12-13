@@ -1,0 +1,1014 @@
+{
+  "_about": "Airports charter flights may not use. military: FAA US fields owned by the Air Force/Army/Navy/Coast Guard without public joint use (scripts/update-restricted-airports.cjs). namePatterns: SQL LIKE patterns for military fields outside FAA coverage. civilNameHints: a name that also contains one of these has a public civil side. dualUseAllow: fields a pattern matches that have a public civil side.",
+  "namePatterns": [
+    "CFB %",
+    "%Canadian Forces%",
+    "%Base Aérea%",
+    "%Base Aerea%",
+    "%Base Aérienne%",
+    "%Air Base%",
+    "%Air Force%",
+    "%Air Station%",
+    "%Naval%",
+    "%Military%",
+    "%Militar%",
+    "%Army Air%",
+    "%Fliegerhorst%"
+  ],
+  "civilNameHints": [
+    "%Airport%",
+    "%Aeropuerto%",
+    "%Aéroport%",
+    "%Aeroporto%",
+    "%Flughafen%",
+    "%Airfield (civil)%"
+  ],
+  "dualUseAllow": [
+    "CYQQ",
+    "CYYR",
+    "CYBG"
+  ],
+  "faaEdition": "2026-10-01",
+  "military": [
+    {
+      "ident": "12NC",
+      "name": "ATLANTIC FLD MCOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "13NC",
+      "name": "OAK GROVE MCOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "14NC",
+      "name": "CAMP DAVIS MCOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "19LA",
+      "name": "SELF FORWARD LANDING STRIP",
+      "owner": "Army"
+    },
+    {
+      "ident": "1KC",
+      "name": "KALAKAKET CREEK AS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "1MS8",
+      "name": "COLUMBUS AFB AUX FLD, (GUNSHY)",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "22XS",
+      "name": "LONGHORN AUX LANDING STRIP",
+      "owner": "Army"
+    },
+    {
+      "ident": "23XS",
+      "name": "SHORTHORN AUX LANDING STRIP",
+      "owner": "Army"
+    },
+    {
+      "ident": "2AK1",
+      "name": "BLAIR LAKE",
+      "owner": "Army"
+    },
+    {
+      "ident": "2AK2",
+      "name": "CLEAR CREEK",
+      "owner": "Army"
+    },
+    {
+      "ident": "2CB",
+      "name": "CAMP BLANDING AAF (CAMP BLANDING MIL RESERVATION)",
+      "owner": "Army"
+    },
+    {
+      "ident": "3G5",
+      "name": "DAWSON AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "95E",
+      "name": "STALLION AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "9L2",
+      "name": "EDWARDS AF AUX NORTH BASE",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "9TX5",
+      "name": "CAMP BULLIS ALS (CALS)",
+      "owner": "Army"
+    },
+    {
+      "ident": "AK71",
+      "name": "LONELY AS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "CA62",
+      "name": "MC MILLAN",
+      "owner": "Army"
+    },
+    {
+      "ident": "CO90",
+      "name": "USAF ACADEMY BULLSEYE AUX AIRFIELD",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "FJDG",
+      "name": "DIEGO GARCIA NSF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "FL34",
+      "name": "EGLIN AUX FLD 6",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KADW",
+      "name": "JOINT BASE ANDREWS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KAFF",
+      "name": "USAF ACADEMY DAVIS AIRFIELD",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KAGR",
+      "name": "MACDILL AFB AUX FLD",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KAHC",
+      "name": "AMEDEE AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KAPG",
+      "name": "PHILLIPS AAF (ABERDEEN PROVING GROUND)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KAPH",
+      "name": "AP HILL LZ (FORT AP HILL)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KAYX",
+      "name": "ARNOLD AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KAZU",
+      "name": "ARROWHEAD ASSAULT STRIP",
+      "owner": "Army"
+    },
+    {
+      "ident": "KBAB",
+      "name": "BEALE AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KBAD",
+      "name": "BARKSDALE AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KBIF",
+      "name": "BIGGS AAF (FORT BLISS)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KBIX",
+      "name": "KEESLER AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KBKF",
+      "name": "BUCKLEY SPACE FORCE BASE",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KBYS",
+      "name": "BICYCLE LAKE AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KCBM",
+      "name": "COLUMBUS AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KCKA",
+      "name": "KEGELMAN AF AUX FLD",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KCOF",
+      "name": "PATRICK SPACE FORCE BASE",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KCVS",
+      "name": "CANNON AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KDAA",
+      "name": "DAVISON AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KDLF",
+      "name": "LAUGHLIN AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KDMA",
+      "name": "DAVIS MONTHAN AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KDPG",
+      "name": "MICHAEL AAF (DUGWAY PROVING GROUND)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KDYS",
+      "name": "DYESS AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KEDW",
+      "name": "EDWARDS AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KEGI",
+      "name": "DUKE FLD,(EGLIN AF AUX NR 3)",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KEND",
+      "name": "VANCE AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KEOD",
+      "name": "SABRE AAF (FORT CAMPBELL)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KFAF",
+      "name": "FELKER AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KFBG",
+      "name": "SIMMONS AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KFCS",
+      "name": "BUTTS AAF (FORT CARSON)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KFFO",
+      "name": "WRIGHT-PATTERSON AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KFMH",
+      "name": "CAPE COD COAST GUARD AIR STATION",
+      "owner": "Coast Guard"
+    },
+    {
+      "ident": "KFRI",
+      "name": "MARSHALL AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KFSI",
+      "name": "HENRY POST AAF (FORT SILL)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KFTK",
+      "name": "GODMAN AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KGAX",
+      "name": "WILLIAMS AUXILIARY AIRFIELD 6",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KGRF",
+      "name": "GRAY AAF (JOINT BASE LEWIS-MCCHORD)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KGSB",
+      "name": "SEYMOUR JOHNSON AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KGTB",
+      "name": "WHEELER-SACK AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KGXF",
+      "name": "GILA BEND AF AUX",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KHBE",
+      "name": "HIMSEL AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KHFF",
+      "name": "MACKALL AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KHIF",
+      "name": "HILL AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KHMN",
+      "name": "HOLLOMAN AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KHOP",
+      "name": "CAMPBELL AAF (FORT CAMPBELL)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KHRT",
+      "name": "HURLBURT FLD",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KHST",
+      "name": "HOMESTEAD ARB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KHUA",
+      "name": "REDSTONE AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KIAB",
+      "name": "MC CONNELL AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KINS",
+      "name": "CREECH AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KLFI",
+      "name": "LANGLEY AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KLGF",
+      "name": "LAGUNA AAF (YUMA PROVING GROUND)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KLRF",
+      "name": "LITTLE ROCK AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KLSF",
+      "name": "LAWSON AAF (FORT BENNING)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KLSV",
+      "name": "NELLIS AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KLTS",
+      "name": "ALTUS AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KLUF",
+      "name": "LUKE AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KMCF",
+      "name": "MACDILL AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KMGE",
+      "name": "DOBBINS ARB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KMIB",
+      "name": "MINOT AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KMMT",
+      "name": "MC ENTIRE JNGB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KMTC",
+      "name": "SELFRIDGE ANGB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KMUO",
+      "name": "MOUNTAIN HOME AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KMXF",
+      "name": "MAXWELL AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KNBC",
+      "name": "BEAUFORT MCAS (MERRITT FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNBG",
+      "name": "NEW ORLEANS NAS JRB (ALVIN CALLENDER FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNBJ",
+      "name": "BARIN NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNCA",
+      "name": "NEW RIVER MCAS (MCCUTCHEON FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNDY",
+      "name": "DAHLGREN NSF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNDZ",
+      "name": "WHITING FLD NAS SOUTH",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNEL",
+      "name": "LAKEHURST MAXFIELD FLD",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNEN",
+      "name": "WHITEHOUSE NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNFD",
+      "name": "SUMMERDALE NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNFE",
+      "name": "FENTRESS NALF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNFG",
+      "name": "CAMP PENDLETON MCAS (MUNN FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNFJ",
+      "name": "CHOCTAW NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNFL",
+      "name": "FALLON NAS (VAN VOORHIS FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNFW",
+      "name": "FORT WORTH NAS JRB (CARSWELL FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNGP",
+      "name": "CORPUS CHRISTI NAS (TRUAX FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNGS",
+      "name": "SANTA ROSA NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNGT",
+      "name": "GOLIAD NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNGU",
+      "name": "NORFOLK NS (CHAMBERS FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNGW",
+      "name": "CABANISS FLD NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNHK",
+      "name": "PATUXENT RIVER NAS (TRAPNELL FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNHU",
+      "name": "NORFOLK NS",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNID",
+      "name": "CHINA LAKE NAWS (ARMITAGE FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNIP",
+      "name": "JACKSONVILLE NAS (TOWERS FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNJK",
+      "name": "EL CENTRO NAF (VRACIU FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNJM",
+      "name": "BOGUE FLD MCALF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNJW",
+      "name": "JOE WILLIAMS NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNKT",
+      "name": "CHERRY POINT MCAS (CUNNINGHAM FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNKX",
+      "name": "MIRAMAR MCAS (JOE FOSS FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNLC",
+      "name": "LEMOORE NAS (REEVES FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNMM",
+      "name": "MERIDIAN NAS (MC CAIN FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNOG",
+      "name": "ORANGE GROVE NALF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNOW",
+      "name": "PORT ANGELES CGAS",
+      "owner": "Coast Guard"
+    },
+    {
+      "ident": "KNPA",
+      "name": "PENSACOLA NAS (FORREST SHERMAN FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNQI",
+      "name": "KINGSVILLE NAS",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNQX",
+      "name": "KEY WEST NAS (BOCA CHICA FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNRA",
+      "name": "COUPEVILLE NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNRB",
+      "name": "MAYPORT NS (ADM DAVID L MCDONALD FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNRQ",
+      "name": "SPENCER NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNRS",
+      "name": "IMPERIAL BEACH NOLF (REAM FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNSE",
+      "name": "WHITING FLD NAS NORTH",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNSI",
+      "name": "SAN NICOLAS ISLAND NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNTD",
+      "name": "POINT MUGU NAS (NAVAL BASE VENTURA CO)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNTU",
+      "name": "OCEANA NAS (APOLLO SOUCEK FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNUC",
+      "name": "SAN CLEMENTE ISLAND NALF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNUI",
+      "name": "WEBSTER NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNUW",
+      "name": "WHIDBEY ISLAND NAS (AULT FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNWL",
+      "name": "WALDRON FLD NOLF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNXP",
+      "name": "TWENTYNINE PALMS SELF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNYG",
+      "name": "QUANTICO MCAF (TURNER FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KNZY",
+      "name": "NORTH ISLAND NAS (HALSEY FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "KOFF",
+      "name": "OFFUTT AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KOZR",
+      "name": "CAIRNS AAF (FORT RUCKER)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KPAM",
+      "name": "TYNDALL AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KPOB",
+      "name": "POPE AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KPOE",
+      "name": "MAKS AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KRBM",
+      "name": "ROBINSON AAF (CAMP ROBINSON)",
+      "owner": "Army"
+    },
+    {
+      "ident": "KRCA",
+      "name": "ELLSWORTH AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KRDR",
+      "name": "GRAND FORKS AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KRND",
+      "name": "RANDOLPH AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KRYM",
+      "name": "RAY S MILLER AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KSEQ",
+      "name": "RANDOLPH AFB AUX",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KSKA",
+      "name": "FAIRCHILD AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KSLI",
+      "name": "LOS ALAMITOS AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KSSC",
+      "name": "SHAW AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KSUU",
+      "name": "TRAVIS AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KSVN",
+      "name": "HUNTER AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "KSZL",
+      "name": "WHITEMAN AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KTCM",
+      "name": "MCCHORD FLD (JOINT BASE LEWIS-MCCHORD)",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KTIK",
+      "name": "TINKER AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KTNX",
+      "name": "TONOPAH TEST RANGE",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KVAD",
+      "name": "MOODY AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KVBG",
+      "name": "VANDENBERG SPACE FORCE BASE",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KVOK",
+      "name": "VOLK FLD",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KWRB",
+      "name": "ROBINS AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KWRI",
+      "name": "MC GUIRE FLD (JOINT BASE MC GUIRE DIX LAKEHURST)",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KXMR",
+      "name": "CAPE CANAVERAL SPACE FORCE STATION SKID STRIP",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "KXNO",
+      "name": "NORTH AF AUX",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "MT15",
+      "name": "FORT HARRISON AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "NJ24",
+      "name": "WARREN GROVE RANGE",
+      "owner": "Army"
+    },
+    {
+      "ident": "NV72",
+      "name": "SWEETWATER (USMC)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "PAAM",
+      "name": "DRIFTWOOD BAY AIR FORCE STATION",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PAAT",
+      "name": "CASCO COVE CGS",
+      "owner": "Coast Guard"
+    },
+    {
+      "ident": "PABI",
+      "name": "ALLEN AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "PABM",
+      "name": "BIG MOUNTAIN",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PABU",
+      "name": "BULLEN POINT AIR FORCE STATION",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PACZ",
+      "name": "CAPE ROMANZOF LRRS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PAED",
+      "name": "ELMENDORF AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PAEH",
+      "name": "CAPE NEWENHAM LRRS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PAEI",
+      "name": "EIELSON AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PAFB",
+      "name": "LADD AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "PAFR",
+      "name": "BRYANT AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "PAGZ",
+      "name": "GRANITE MOUNTAIN AS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PAIM",
+      "name": "INDIAN MOUNTAIN LRRS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PALU",
+      "name": "CAPE LISBURNE LRRS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PAPC",
+      "name": "PORT CLARENCE CGS",
+      "owner": "Coast Guard"
+    },
+    {
+      "ident": "PASV",
+      "name": "SPARREVOHN LRRS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PASY",
+      "name": "EARECKSON AS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PATC",
+      "name": "TIN CITY LRRS",
+      "owner": "Army"
+    },
+    {
+      "ident": "PATL",
+      "name": "TATALINA LRRS",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PGUA",
+      "name": "ANDERSEN AFB",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "PHBK",
+      "name": "BARKING SANDS PMRF",
+      "owner": "Navy"
+    },
+    {
+      "ident": "PHHI",
+      "name": "WHEELER AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "PHNG",
+      "name": "KANEOHE BAY MCAS (MARION E CARL FLD)",
+      "owner": "Navy"
+    },
+    {
+      "ident": "PHSF",
+      "name": "BRADSHAW ARMY AIRFIELD",
+      "owner": "Army"
+    },
+    {
+      "ident": "PKRO",
+      "name": "DYESS AAF",
+      "owner": "Army"
+    },
+    {
+      "ident": "PKWA",
+      "name": "BUCHOLZ AAF(KWAJALEIN KMR)(ATOLL)",
+      "owner": "Army"
+    },
+    {
+      "ident": "PWAK",
+      "name": "WAKE ISLAND AIRFIELD",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "SH1",
+      "name": "SHELBY AUXILIARY FLD ONE",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "T70",
+      "name": "LAUGHLIN AFB AUX NR 1",
+      "owner": "Air Force"
+    },
+    {
+      "ident": "W94",
+      "name": "CAMP PEARY LNDG STRIP",
+      "owner": "Army"
+    },
+    {
+      "ident": "WS20",
+      "name": "YOUNG TACTICAL LANDING SITE",
+      "owner": "Army"
+    },
+    {
+      "ident": "Z99",
+      "name": "METTIE AIRSTRIP",
+      "owner": "Army"
+    }
+  ]
+}
